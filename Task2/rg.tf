@@ -1,1 +1,1 @@
-#Resouce_azurerm..
+#Resouce_azurerm..rg

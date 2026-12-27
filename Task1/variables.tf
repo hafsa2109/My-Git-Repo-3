@@ -1,0 +1,1 @@
+#Variableis theplace holder for the values that are used in the terraform configuration files. It is used to make the code more dynamic and reusable. Variables can be defined in a separate file called variables.tf or directly in the main configuration file. They can also have default values, descriptions, and types.
